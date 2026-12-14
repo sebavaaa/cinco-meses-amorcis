@@ -117,7 +117,7 @@ const seccionesCompletadas = {
   carta: false
 };
 const CARTEL_FINAL_TEXTO =
-  "Te amo, María Ignacia. Ame cada día de estos cinco meses junto a ti. Deseo pasar muchos más a tu lado";
+  "Te amo, María Ignacia. Me encantó cada día de estos cinco meses contigo, y ojalá vengan muchísimos más a tu lado.";
 
 function todoCompletado() {
   return (
